@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFix IT Support - บริการซ่อมคอมพิวเตอร์และมือถือ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 🛠️ [จุดที่ 1 แก้ไข] เพิ่ม CSS สำหรับหน้า Preloader โลโก้ตอนเข้าเว็บ */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ffffff; /* พื้นหลังสีขาวตอนโหลด */
+            z-index: 9999; /* อยู่บนสุดของทุกเลเยอร์ */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.8s ease, visibility 0.8s ease; /* เฟดจางหายแบบสมูท */
+        }
+        .preloader-logo {
+            max-width: 250px; /* ขนาดโลโก้ตรงกลางตอนโหลด */
+            height: auto;
+            animation: pulse 1.8s infinite ease-in-out; /* ลูกเล่นโลโก้เต้นเบาๆ */
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.05); opacity: 1; }
+        }
+
+        /* CSS เดิมที่มีอยู่ */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1597872200969-2b65dff80221?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 150px 0;
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        
+        /* สไตล์ความสูงของโลโก้ที่แถบเมนู */
+        .navbar-brand img {
+            height: 40px; 
+            width: auto;
+        }
+    </style>
+</head>
+<body class="smooth-scroll" id="home">
+
+    <div id="preloader">
+        <img src="logo.png" alt="TechFix Logo" class="preloader-logo">
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <img src="logo.png" alt="TechFix Logo" class="me-2">TechFix
+            </a>
+            <button class="navbar-dark navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">หน้าแรก</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">บริการของเรา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">คอมพิวเตอร์-มือถือมีปัญหา ให้ TechFix ดูแล</h1>
+            <p class="lead mb-4">บริการซ่อม ตรวจเช็ค สเปคคอมพิวเตอร์ และอุปกรณ์ไอทีทุกชนิด โดยช่างผู้เชี่ยวชาญ รวดเร็ว ทันใจ ในราคาย่อมเยา</p>
+            <a href="#contact" class="btn btn-primary btn-lg px-4">จองคิวซ่อม/ปรึกษาฟรี</a>
+        </div>
+    </header>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">บริการของเรา</h2>
+                <p class="text-muted">แก้ไขทุกปัญหาไอที ครบจบในที่เดียว</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="ซ่อมคอมพิวเตอร์">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">ซ่อม PC / โน้ตบุ๊ก</h5>
+                            <p class="card-text text-muted">อาการเปิดไม่ติด, เครื่องค้าง, ล้างเครื่อง, ลงโปรแกรมใหม่ หรืออัปเกรดความเร็ว (SSD/RAM)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="ซ่อมมือถือ">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">ซ่อมสมาร์ทโฟน / แท็บเล็ต</h5>
+                            <p class="card-text text-muted">เปลี่ยนหน้าจอแตก, เปลี่ยนแบตเตอรี่เสื่อม, ซ่อมพอร์ตชาร์จ และกู้ข้อมูลจากเครื่องเปิดไม่ติด</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="ดูแลระบบ">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">จัดสเปคคอมฯ & วางระบบ</h5>
+                            <p class="card-text text-muted">ให้คำปรึกษาจัดสเปคคอมพิวเตอร์ตามงบประมาณ วางระบบ Network/Wi-Fi ภายในบ้านและสำนักงาน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container" style="max-width: 600px;">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">แจ้งซ่อม / สอบถามข้อมูล</h2>
+                <p class="text-muted">กรอกข้อมูลเบื้องต้น ช่างของเราจะติดต่อกลับโดยเร็วที่สุด</p>
+            </div>
+            
+            <form action="https://api.sheetmonkey.io/form/qEHZ595cywmFYmERLyKdRF" method="POST" class="shadow p-4 rounded bg-white">
+                <div class="mb-3">
+                    <label for="fullName" class="form-label fw-bold">ชื่อ-นามสกุล <span class="text-danger">*</span></label>
+                    <input type="text" name="FullName" class="form-control" id="fullName" placeholder="สมชาย ใจดี" required>
+                </div>
+                <div class="mb-3">
+                    <label for="phone" class="form-label fw-bold">เบอร์โทรศัพท์ <span class="text-danger">*</span></label>
+                    <input type="tel" name="PhoneNumber" class="form-control" id="phone" placeholder="08X-XXX-XXXX" pattern="[0-9]{9,10}" required>
+                </div>
+                <div class="mb-3">
+                    <label for="serviceType" class="form-label fw-bold">บริการที่สนใจ</label>
+                    <!-- ตรวจสอบให้ชื่อ name="ServiceType" สะกดตัวพิมพ์เล็กพิมพ์ใหญ่ตรงกับช่อง D1 เป๊ะๆ -->
+                    <select name="ServiceType" class="form-select" id="serviceType">
+                        <option value="pc">ซ่อม PC / โน้ตบุ๊ก</option>
+                        <option value="mobile">ซ่อมสมาร์ทโฟน / แท็บเล็ต</option>
+                        <option value="network">จัดสเปคคอมฯ / วางระบบ Network</option>
+                        <option value="other">อื่นๆ</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label fw-bold">รายละเอียดอาการเสียเพิ่มเติม</label>
+                    <textarea name="Message" class="form-control" id="message" rows="4" placeholder="..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">ส่งข้อมูลแจ้งซ่อม</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light py-4">
+        <div class="container text-center">
+            <p class="mb-2"><i class="fa-solid :fa-location-dot me-2 text-primary"></i> 123 ถนนไอที เขตพญาไท กรุงเทพฯ 10400</p>
+            <p class="mb-3"><i class="fa-solid :fa-phone me-2 text-primary"></i> โทร. 02-XXX-XXXX | <i class="fa-solid :fa-envelope me-2 text-primary"></i> info@techfix.com</p>
+            <div class="fs-4 mb-3">
+                <a href="#" class="text-light me-3"><i class="fa-brands :fa-facebook"></i></a>
+                <a href="#" class="text-light me-3"><i class="fa-brands :fa-line"></i></a>
+                <a href="#" class="text-light"><i class="fa-brands :fa-instagram"></i></a>
+            </div>
+            <hr class="bg-secondary">
+            <p class="small text-muted mb-0">&copy; 2026 TechFix IT Support. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            
+            // รอให้ทุกอย่างโหลดเสร็จ แล้วทิ้งเวลาไว้ 500 มิลลิวินาที (เพื่อให้คนเห็นโลโก้แบบสวยๆ ก่อน)
+            setTimeout(function() {
+                preloader.style.opacity = '0';         // ค่อยๆ จางลงด้วย CSS Transition
+                preloader.style.visibility = 'hidden';  // ซ่อนตัวเพื่อไม่ให้บล็อกการกดปุ่มบนเว็บ
+            }, 500);
+        });
+    </script>
+</body>
+</html>
